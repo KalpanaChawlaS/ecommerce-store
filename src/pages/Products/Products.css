@@ -1,0 +1,128 @@
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  color: gray;
+  margin-top: 10px;
+}
+
+.loading {
+  text-align: center;
+}
+
+.products-grid {
+  padding: 30px;
+  display: grid;
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(260px, 1fr)
+    );
+  gap: 25px;
+}
+
+.skeleton-card {
+  height: 380px;
+  border-radius: 20px;
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.pagination button {
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.shop-banner {
+  height: 420px;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  color: white;
+
+  margin-bottom: 40px;
+}
+
+.banner-content h1 {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.banner-content p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.shop-btn {
+  padding: 15px 35px;
+  border: none;
+  border-radius: 30px;
+  background: #6c4cf1;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-btn:hover {
+  background: #5338d4;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .shop-banner {
+    height: 300px;
+  }
+
+  .banner-content h1 {
+    font-size: 35px;
+  }
+
+  .banner-content p {
+    font-size: 16px;
+  }
+}
